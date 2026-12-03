@@ -1,0 +1,92 @@
+[
+  {
+    "example_index": 0,
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Create social-media content matching the user's requirements. Return only valid JSON containing headline, caption, cta, hashtags, and image_prompt. Keep hashtags outside the caption. Do not invent facts or offers. Caption: 60–100 words. Exactly five hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Planning a focused study session\", \"platform\": \"Instagram\", \"audience\": \"University students\", \"tone\": \"Friendly\", \"objective\": \"Engagement\", \"visual_style\": \"Isometric illustration\", \"required_facts\": []}"
+      }
+    ],
+    "baseline_output": "{\n  \"headline\": \"Boost Your Study Sessions with These Tips!\",\n  \"caption\": \"Looking for a more focused study session? Here are some tips to help you stay on track and achieve your goals. #StudyTips #FocusOnLearning #UniversityLife #StudyHabits #StudentLife\",\n  \"cta\": \"Discover More Study Tips!\",\n  \"hashtags\": [\"StudyTips\", \"FocusOnLearning\", \"UniversityLife\", \"StudyHabits\", \"StudentLife\"],\n  \"image_prompt\": \"isometric illustration of a student studying with a desk and books\"\n}",
+    "adapted_output": "{\n  \"headline\": \"Boost Your Study Sessions with These Tips!\",\n  \"caption\": \"Looking for a more focused study session? Here are some tips to help you stay on track and achieve your goals. #StudyTips #FocusOnLearning #UniversityLife #StudyHabits #StudentLife\",\n  \"cta\": \"Discover More Study Tips!\",\n  \"hashtags\": [\n    \"#StudyTips\",\n    \"#FocusOnLearning\",\n    \"#UniversityLife\",\n    \"#StudyHabits\",\n    \"#StudentLife\"\n  ],\n  \"image_prompt\": \"isometric illustration of a student studying with a desk and books in a room\"\n}"
+  },
+  {
+    "example_index": 1,
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Create social-media content matching the user's requirements. Return only valid JSON containing headline, caption, cta, hashtags, and image_prompt. Keep hashtags outside the caption. Do not invent facts or offers. Caption: 80–130 words. Exactly three hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Planning a focused study session\", \"platform\": \"LinkedIn\", \"audience\": \"University students\", \"tone\": \"Professional\", \"objective\": \"Engagement\", \"visual_style\": \"Isometric illustration\", \"required_facts\": []}"
+      }
+    ],
+    "baseline_output": "{\n  \"headline\": \"Boost Your Study Sessions with These Tips\",\n  \"caption\": \"Looking to enhance your study efficiency? Follow these tips for a more focused and productive study session. #StudyTips #Learning #Education\",\n  \"cta\": \"Discover More Study Strategies\",\n  \"hashtags\": [\"StudyTips\", \"Learning\", \"Education\"],\n  \"image_prompt\": \"isometric illustration of a student studying with a desk and books\"\n}",
+    "adapted_output": "{\n  \"headline\": \"Boost Your Study Sessions with These Tips\",\n  \"caption\": \"Creating a focused study session is key to academic success. Follow these tips to maximize your learning time.\",\n  \"cta\": \"Discover More Study Session Tips\",\n  \"hashtags\": [\"StudyTips\", \"AcademicSuccess\", \"UniversityLife\"],\n  \"image_prompt\": \"An isometric illustration of a student studying in a library with a desk and books.\"\n}"
+  },
+  {
+    "example_index": 2,
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Create social-media content matching the user's requirements. Return only valid JSON containing headline, caption, cta, hashtags, and image_prompt. Keep hashtags outside the caption. Do not invent facts or offers. Caption: 60–100 words. Exactly five hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Planning tasks for a student team project\", \"platform\": \"Instagram\", \"audience\": \"University project teams\", \"tone\": \"Friendly\", \"objective\": \"Education\", \"visual_style\": \"Isometric illustration\", \"required_facts\": []}"
+      }
+    ],
+    "baseline_output": "{\n  \"headline\": \"Kickstart Your Student Project with These Essential Tips!\",\n  \"caption\": \"Starting a new project can be overwhelming. Follow these steps to stay organized and on track. #ProjectManagement #StudentLife #TeamWork #StudyTips #ProjectPlanning\",\n  \"cta\": \"Learn More About Project Management Tips!\",\n  \"hashtags\": [\"ProjectManagement\", \"StudentLife\", \"TeamWork\", \"StudyTips\", \"ProjectPlanning\"],\n  \"image_prompt\": \"isometric illustration of a student team working on a project\"\n}",
+    "adapted_output": "{\n  \"headline\": \"5 Tips to Organize Your Student Project Team\",\n  \"caption\": \"Boost your project success with these 5 tips. From setting clear goals to assigning roles, learn how to streamline your team's workflow.\",\n  \"cta\": \"Discover More Tips!\",\n  \"hashtags\": [\"StudentProjects\", \"TeamManagement\", \"ProjectSuccess\", \"UniversityLife\", \"StudyTips\"],\n  \"image_prompt\": \"isometric illustration of a student project team working on a whiteboard\"\n}"
+  },
+  {
+    "example_index": 3,
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Create social-media content matching the user's requirements. Return only valid JSON containing headline, caption, cta, hashtags, and image_prompt. Keep hashtags outside the caption. Do not invent facts or offers. Caption: 80–130 words. Exactly three hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Planning tasks for a student team project\", \"platform\": \"LinkedIn\", \"audience\": \"University project teams\", \"tone\": \"Professional\", \"objective\": \"Education\", \"visual_style\": \"Isometric illustration\", \"required_facts\": []}"
+      }
+    ],
+    "baseline_output": "{\n  \"headline\": \"Maximizing Efficiency: A Guide for Student Team Projects\",\n  \"caption\": \"Effective planning is key to success in any student project. Follow these steps to streamline your team’s workflow and achieve outstanding results.\",\n  \"cta\": \"Download our guide now!\",\n  \"hashtags\": [\"StudentProjects\", \"TeamWorkTips\", \"ProjectManagement\"],\n  \"image_prompt\": \"isometric illustration of a team working on a project with a calendar and a laptop\"\n}",
+    "adapted_output": "{\n  \"headline\": \"Boost Your Student Project Success with Effective Task Planning\",\n  \"caption\": \"Mastering task planning is key to success in any student project. Follow these steps to ensure your team stays on track and delivers high-quality results.\",\n  \"cta\": \"Download our free project planning guide today!\",\n  \"hashtags\": [\"#ProjectManagement\", \"#StudentTeams\", \"#TeamSuccess\"],\n  \"image_prompt\": \"An isometric illustration of a team working on a project with a calendar and a list of tasks\"\n}"
+  },
+  {
+    "example_index": 4,
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Create social-media content matching the user's requirements. Return only valid JSON containing headline, caption, cta, hashtags, and image_prompt. Keep hashtags outside the caption. Do not invent facts or offers. Caption: 60–100 words. Exactly five hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Designing a simple board game prototype\", \"platform\": \"Instagram\", \"audience\": \"Student game designers\", \"tone\": \"Friendly\", \"objective\": \"Engagement\", \"visual_style\": \"Soft gouache illustration\", \"required_facts\": []}"
+      }
+    ],
+    "baseline_output": "{\n  \"headline\": \"🎨 Designing Your First Board Game? Here’s How!\",\n  \"caption\": \"Starting a new board game project? Follow these steps to create your first prototype. 🎲 #GameDesign #Prototype #BoardGames #GameDevelopment #StudentDesigners\",\n  \"cta\": \"Share your game idea in the comments! Let’s collaborate!\",\n  \"hashtags\": [\n    \"#GameDesign\",\n    \"Prototype\",\n    \"BoardGames\",\n    \"GameDevelopment\",\n    \"StudentDesigners\"\n  ],\n  \"image_prompt\": \"A soft gouache illustration of a simple board game prototype with dice and tokens.\"\n}",
+    "adapted_output": "{\n  \"headline\": \"🎨 Designing Your First Board Game? Here’s How!\",\n  \"caption\": \"Starting your game design journey? This post is for you! From brainstorming ideas to creating prototypes, I’ll share tips and tricks to help you get started. Let’s make some fun together!\",\n  \"cta\": \"Join the discussion & share your first prototype in the comments!\",\n  \"hashtags\": [\"#GameDesign\", \"#Prototype\", \"#StudentGameDesigners\", \"#BoardGames\", \"#CreativeJourney\"],\n  \"image_prompt\": \"A soft gouache illustration of a simple board game prototype with a sketchbook and dice\"\n}"
+  },
+  {
+    "example_index": 5,
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Create social-media content matching the user's requirements. Return only valid JSON containing headline, caption, cta, hashtags, and image_prompt. Keep hashtags outside the caption. Do not invent facts or offers. Caption: 80–130 words. Exactly three hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Designing a simple board game prototype\", \"platform\": \"LinkedIn\", \"audience\": \"Student game designers\", \"tone\": \"Professional\", \"objective\": \"Engagement\", \"visual_style\": \"Soft gouache illustration\", \"required_facts\": []}"
+      }
+    ],
+    "baseline_output": "{\n  \"headline\": \"Prototype Design: A Step-by-Step Guide for Student Game Designers\",\n  \"caption\": \"Join us in creating a simple board game prototype! Learn the essential steps and tips from experienced student game designers. Share your own experiences and feedback.\",\n  \"cta\": \"Join the discussion and share your thoughts on creating a simple board game prototype!\",\n  \"hashtags\": [\"#GameDesign\", \"#StudentProjects\", \"#PrototypeDesign\"],\n  \"image_prompt\": \"A soft gouache illustration of a simple board game prototype with components like dice, tokens, and a game board\"\n}",
+    "adapted_output": "{\n  \"headline\": \"Prototype Design: A Step-by-Step Guide for Student Game Designers\",\n  \"caption\": \"Creating a simple board game prototype is an essential step in the design process. This guide will walk you through the basics of designing a prototype, from concept to playtest.\",\n  \"cta\": \"Join our community to share your prototype and get feedback!\",\n  \"hashtags\": [\"#GameDesign\", \"#PrototypeDesign\", \"#StudentDesign\"],\n  \"image_prompt\": \"A soft gouache illustration of a simple board game prototype with components like dice, tokens, and a game board.\"\n}"
+  }
+]

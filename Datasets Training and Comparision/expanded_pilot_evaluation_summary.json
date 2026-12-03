@@ -1,0 +1,31 @@
+{
+  "experiment": "Expanded LoRA pilot",
+  "training_examples": 48,
+  "validation_examples": 6,
+  "pretrained_validation_loss": 3.322648286819458,
+  "adapted_validation_loss": 2.772388458251953,
+  "relative_loss_reduction_percent": 16.560880992138674,
+  "interpretation": "Lower validation loss measures target-token prediction, not the percentage improvement in generated post quality.",
+  "generation_checks": {
+    "pretrained": {
+      "schema_pass": 6,
+      "length_pass": 0,
+      "no_hashtags_pass": 2,
+      "hashtag_count_pass": 6,
+      "hashtag_prefix_pass": 1
+    },
+    "expanded_adapter": {
+      "schema_pass": 5,
+      "length_pass": 0,
+      "no_hashtags_pass": 5,
+      "hashtag_count_pass": 5,
+      "hashtag_prefix_pass": 3
+    }
+  },
+  "limitations": [
+    "Small synthetic dataset",
+    "Validation set used repeatedly during development",
+    "Caption length remains unresolved",
+    "CTA and image-prompt quality require human assessment"
+  ]
+}

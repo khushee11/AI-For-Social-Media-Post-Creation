@@ -1,0 +1,57 @@
+{
+  "train_ids": [
+    "example_003",
+    "example_004",
+    "example_009",
+    "example_010",
+    "example_011",
+    "example_012",
+    "example_013",
+    "example_014",
+    "example_019",
+    "example_020",
+    "example_021",
+    "example_022",
+    "example_023",
+    "example_024",
+    "example_025",
+    "example_026",
+    "example_027",
+    "example_028",
+    "example_029",
+    "example_030",
+    "example_031",
+    "example_032",
+    "example_035",
+    "example_036",
+    "example_037",
+    "example_038",
+    "example_039",
+    "example_040"
+  ],
+  "validation_ids": [
+    "example_005",
+    "example_006",
+    "example_015",
+    "example_016",
+    "example_033",
+    "example_034"
+  ],
+  "test_ids": [
+    "example_001",
+    "example_002",
+    "example_007",
+    "example_008",
+    "example_017",
+    "example_018"
+  ],
+  "reserved_campaigns": [
+    "campaign_001",
+    "campaign_003",
+    "campaign_004",
+    "campaign_008",
+    "campaign_009",
+    "campaign_017"
+  ],
+  "note": "Validation used for development. Test remains held out. New examples may be added only to training."
+}

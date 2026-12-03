@@ -1,0 +1,206 @@
+[
+  {
+    "example_index": 0,
+    "brief": {
+      "topic": "Planning a focused study session",
+      "platform": "Instagram",
+      "audience": "University students",
+      "tone": "Friendly",
+      "objective": "Engagement",
+      "visual_style": "Isometric illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Write only the social-media caption. Do not return JSON, a headline, a separate CTA, or hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Planning a focused study session\", \"platform\": \"Instagram\", \"audience\": \"University students\", \"tone\": \"Friendly\", \"objective\": \"Engagement\", \"required_facts\": []}\nWrite 60–100 words.\nExplain three concrete actions relevant to the topic.\nDo not promise tips without providing them.\nDo not invent events, products, communities, offers, or guaranteed outcomes.\nFor Professional tone, use clear professional language without emojis."
+      }
+    ],
+    "pretrained": {
+      "raw_caption": "Starting your week right? Here’s how to make it count! 📚📅✍️ First, set clear goals for your study session. Second, create a quiet space free from distractions. Lastly, take short breaks to recharge and stay focused. #StudySmarterNotHarder",
+      "word_count": 36,
+      "length_pass": false,
+      "no_hashtags_pass": false
+    },
+    "fine_tuned": {
+      "raw_caption": "Starting a focused study session? Here are 3 steps: First, create a quiet space free from distractions. Second, set specific goals and a timeline for your study. Lastly, take short breaks to refresh your mind. Let's learn together! 📚⏰📖",
+      "word_count": 38,
+      "length_pass": false,
+      "no_hashtags_pass": true
+    }
+  },
+  {
+    "example_index": 1,
+    "brief": {
+      "topic": "Planning a focused study session",
+      "platform": "LinkedIn",
+      "audience": "University students",
+      "tone": "Professional",
+      "objective": "Engagement",
+      "visual_style": "Isometric illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Write only the social-media caption. Do not return JSON, a headline, a separate CTA, or hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Planning a focused study session\", \"platform\": \"LinkedIn\", \"audience\": \"University students\", \"tone\": \"Professional\", \"objective\": \"Engagement\", \"required_facts\": []}\nWrite 80–130 words.\nExplain three concrete actions relevant to the topic.\nDo not promise tips without providing them.\nDo not invent events, products, communities, offers, or guaranteed outcomes.\nFor Professional tone, use clear professional language without emojis."
+      }
+    ],
+    "pretrained": {
+      "raw_caption": "Starting your day right? Here’s how to make the most of a focused study session. First, set clear goals for what you want to achieve in that hour. Second, create a quiet space free from distractions. Lastly, take short breaks to recharge and stay alert. These steps will help you maximize your learning time. 📚⏰💪",
+      "word_count": 54,
+      "length_pass": false,
+      "no_hashtags_pass": true
+    },
+    "fine_tuned": {
+      "raw_caption": "Starting your day right? Here’s how to make the most of a focused study session. First, set clear goals for what you want to achieve. Second, create a dedicated space free from distractions. Lastly, take regular breaks to avoid burnout. These steps will help you stay on track and maximize your learning time.",
+      "word_count": 53,
+      "length_pass": false,
+      "no_hashtags_pass": true
+    }
+  },
+  {
+    "example_index": 2,
+    "brief": {
+      "topic": "Planning tasks for a student team project",
+      "platform": "Instagram",
+      "audience": "University project teams",
+      "tone": "Friendly",
+      "objective": "Education",
+      "visual_style": "Isometric illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Write only the social-media caption. Do not return JSON, a headline, a separate CTA, or hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Planning tasks for a student team project\", \"platform\": \"Instagram\", \"audience\": \"University project teams\", \"tone\": \"Friendly\", \"objective\": \"Education\", \"required_facts\": []}\nWrite 60–100 words.\nExplain three concrete actions relevant to the topic.\nDo not promise tips without providing them.\nDo not invent events, products, communities, offers, or guaranteed outcomes.\nFor Professional tone, use clear professional language without emojis."
+      }
+    ],
+    "pretrained": {
+      "raw_caption": "Starting a new semester means setting goals and organizing tasks for your student team project. Here are three steps to get you started:\n\n1. **Create a Timeline**: Break down your project into manageable sections and assign deadlines. This helps keep everyone on track.\n\n2. **Establish Communication Channels**: Use tools like Slack or Google Hangouts to stay connected. Regular check-ins can prevent delays and ensure all parts of the project are moving forward.\n\n3. **Set Milestones**: Define key milestones that indicate progress. Celebrating these successes can boost morale and motivation throughout the project.",
+      "word_count": 93,
+      "length_pass": true,
+      "no_hashtags_pass": true
+    },
+    "fine_tuned": {
+      "raw_caption": "Starting a new semester means setting goals and organizing your projects. Here are three steps to help you manage your student team project effectively:\n\n1. **Create a Timeline**: Break down the project into smaller milestones with deadlines. This helps in tracking progress and staying on track.\n\n2. **Assign Roles and Responsibilities**: Clearly define each member’s role and responsibilities. This ensures everyone knows what they need to do and reduces confusion.\n\n3. **Regular Check-ins**: Schedule regular meetings to discuss progress, challenges, and adjustments. Open communication keeps the team aligned and motivated.",
+      "word_count": 91,
+      "length_pass": true,
+      "no_hashtags_pass": true
+    }
+  },
+  {
+    "example_index": 3,
+    "brief": {
+      "topic": "Planning tasks for a student team project",
+      "platform": "LinkedIn",
+      "audience": "University project teams",
+      "tone": "Professional",
+      "objective": "Education",
+      "visual_style": "Isometric illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Write only the social-media caption. Do not return JSON, a headline, a separate CTA, or hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Planning tasks for a student team project\", \"platform\": \"LinkedIn\", \"audience\": \"University project teams\", \"tone\": \"Professional\", \"objective\": \"Education\", \"required_facts\": []}\nWrite 80–130 words.\nExplain three concrete actions relevant to the topic.\nDo not promise tips without providing them.\nDo not invent events, products, communities, offers, or guaranteed outcomes.\nFor Professional tone, use clear professional language without emojis."
+      }
+    ],
+    "pretrained": {
+      "raw_caption": "As we embark on planning our student team project, here are three key steps to ensure success: First, create a detailed timeline with milestones and deadlines. Second, assign specific roles and responsibilities to each team member. Lastly, regularly update and review progress to stay on track. These practices will help us manage our time effectively and achieve outstanding results!",
+      "word_count": 59,
+      "length_pass": false,
+      "no_hashtags_pass": true
+    },
+    "fine_tuned": {
+      "raw_caption": "As we embark on planning our student team project, here are three key steps to ensure success: First, clearly define each member’s role and responsibilities to avoid duplication of efforts. Second, establish regular check-ins to monitor progress and address any issues promptly. Lastly, set achievable milestones to keep everyone motivated and on track. These practices will help us deliver high-quality work efficiently.",
+      "word_count": 64,
+      "length_pass": false,
+      "no_hashtags_pass": true
+    }
+  },
+  {
+    "example_index": 4,
+    "brief": {
+      "topic": "Designing a simple board game prototype",
+      "platform": "Instagram",
+      "audience": "Student game designers",
+      "tone": "Friendly",
+      "objective": "Engagement",
+      "visual_style": "Soft gouache illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Write only the social-media caption. Do not return JSON, a headline, a separate CTA, or hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Designing a simple board game prototype\", \"platform\": \"Instagram\", \"audience\": \"Student game designers\", \"tone\": \"Friendly\", \"objective\": \"Engagement\", \"required_facts\": []}\nWrite 60–100 words.\nExplain three concrete actions relevant to the topic.\nDo not promise tips without providing them.\nDo not invent events, products, communities, offers, or guaranteed outcomes.\nFor Professional tone, use clear professional language without emojis."
+      }
+    ],
+    "pretrained": {
+      "raw_caption": "Starting a new project? Designing a simple board game prototype is exciting! Here are three steps: First, sketch out your game’s mechanics and rules. Second, create a prototype using basic materials like cardboard and dice. Third, gather feedback from friends and make adjustments. Let's share ideas and progress together! 🎲✨",
+      "word_count": 49,
+      "length_pass": false,
+      "no_hashtags_pass": true
+    },
+    "fine_tuned": {
+      "raw_caption": "Starting a new project? Designing a simple board game prototype is exciting! Here are three steps to get you started:\n\n1. Sketch out your game mechanics and rules on paper first.\n2. Create a prototype using cardboard and dice for testing.\n3. Gather feedback from friends and family to refine your design.\n\nLet's make this fun and creative together! 🎲✨",
+      "word_count": 59,
+      "length_pass": false,
+      "no_hashtags_pass": true
+    }
+  },
+  {
+    "example_index": 5,
+    "brief": {
+      "topic": "Designing a simple board game prototype",
+      "platform": "LinkedIn",
+      "audience": "Student game designers",
+      "tone": "Professional",
+      "objective": "Engagement",
+      "visual_style": "Soft gouache illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Write only the social-media caption. Do not return JSON, a headline, a separate CTA, or hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Designing a simple board game prototype\", \"platform\": \"LinkedIn\", \"audience\": \"Student game designers\", \"tone\": \"Professional\", \"objective\": \"Engagement\", \"required_facts\": []}\nWrite 80–130 words.\nExplain three concrete actions relevant to the topic.\nDo not promise tips without providing them.\nDo not invent events, products, communities, offers, or guaranteed outcomes.\nFor Professional tone, use clear professional language without emojis."
+      }
+    ],
+    "pretrained": {
+      "raw_caption": "Crafting a simple board game prototype? Join us in exploring the design process! 🎲 Let's dive into three key steps: first, sketch out your game mechanics and rules; second, create a prototype playtest document to gather feedback; third, iterate based on player input to refine your concept. Share your thoughts and challenges with fellow student game designers! 📝🎮",
+      "word_count": 56,
+      "length_pass": false,
+      "no_hashtags_pass": true
+    },
+    "fine_tuned": {
+      "raw_caption": "Crafting a simple board game prototype? Join us in exploring the design process! 🎲 Let's dive into three key steps: first, sketch out your game mechanics and rules; second, create a prototype playtest document to gather feedback; third, iterate based on player input to refine your concept. Share your thoughts and learn from others in our community! 📝🎮",
+      "word_count": 56,
+      "length_pass": false,
+      "no_hashtags_pass": true
+    }
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "id": "example_001",
+    "campaign_id": "campaign_001",
+    "brief": {
+      "topic": "Building a graphic design portfolio",
+      "platform": "Instagram",
+      "audience": "Students and recent graduates",
+      "tone": "Friendly",
+      "objective": "Education",
+      "visual_style": "Editorial flat illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Create social-media content matching the user's requirements. Return only valid JSON containing headline, caption, cta, hashtags, and image_prompt. Keep hashtags outside the caption. Do not invent facts or offers. Caption: 60–100 words. Exactly five hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Building a graphic design portfolio\", \"platform\": \"Instagram\", \"audience\": \"Students and recent graduates\", \"tone\": \"Friendly\", \"objective\": \"Education\", \"visual_style\": \"Editorial flat illustration\", \"required_facts\": []}"
+      }
+    ],
+    "generation_settings": {
+      "max_new_tokens": 900,
+      "do_sample": false,
+      "corrective_retries": 0
+    },
+    "pretrained": {
+      "raw_output": "{\n  \"headline\": \"5 Tips for Building an Eye-Catching Graphic Design Portfolio\",\n  \"caption\": \"Creating a strong graphic design portfolio is crucial for your career. Follow these tips to showcase your skills effectively.\",\n  \"cta\": \"Learn More →\",\n  \"hashtags\": [\"GraphicDesign\", \"PortfolioTips\", \"StudentAdvice\", \"DesignCareer\", \"CreativeSkills\"],\n  \"image_prompt\": \"A person holding a laptop with a graphic design portfolio open, surrounded by various design elements like icons, shapes, and text.\"\n}",
+      "checks": {
+        "valid_json": true,
+        "schema_pass": true,
+        "caption_words": 19,
+        "length_pass": false,
+        "no_hashtags_pass": true,
+        "hashtag_count_pass": true,
+        "hashtag_prefix_pass": false
+      }
+    },
+    "expanded_adapter": {
+      "raw_output": "{\"headline\": \"How to Build a Graphic Design Portfolio\", \"caption\": \"A graphic design portfolio is a collection of your best work that showcases your skills and experience. It’s a great way to stand out in a competitive job market. Here are some tips on how to build a professional and visually appealing portfolio.\", \"cta\": \"Check out our graphic design portfolio building guide!\", \"hashtags\": [\"GraphicDesignPortfolio\", \"GraphicDesignTips\", \"GraphicDesignJobs\", \"GraphicDesignSkills\", \"GraphicDesignExperience\"], \"image_prompt\": \"A graphic design portfolio with a mix of different designs and styles\"}",
+      "checks": {
+        "valid_json": true,
+        "schema_pass": true,
+        "caption_words": 43,
+        "length_pass": false,
+        "no_hashtags_pass": true,
+        "hashtag_count_pass": true,
+        "hashtag_prefix_pass": false
+      }
+    }
+  },
+  {
+    "id": "example_002",
+    "campaign_id": "campaign_001",
+    "brief": {
+      "topic": "Building a graphic design portfolio",
+      "platform": "LinkedIn",
+      "audience": "Students and recent graduates",
+      "tone": "Professional",
+      "objective": "Education",
+      "visual_style": "Editorial flat illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Create social-media content matching the user's requirements. Return only valid JSON containing headline, caption, cta, hashtags, and image_prompt. Keep hashtags outside the caption. Do not invent facts or offers. Caption: 80–130 words. Exactly three hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Building a graphic design portfolio\", \"platform\": \"LinkedIn\", \"audience\": \"Students and recent graduates\", \"tone\": \"Professional\", \"objective\": \"Education\", \"visual_style\": \"Editorial flat illustration\", \"required_facts\": []}"
+      }
+    ],
+    "generation_settings": {
+      "max_new_tokens": 900,
+      "do_sample": false,
+      "corrective_retries": 0
+    },
+    "pretrained": {
+      "raw_output": "{\n  \"headline\": \"Unlocking Success: Tips for Building Your Graphic Design Portfolio\",\n  \"caption\": \"Crafting a compelling graphic design portfolio is crucial for showcasing your skills to potential employers. Follow these tips to build a portfolio that stands out.\",\n  \"cta\": \"Learn More About Building Your Graphic Design Portfolio\",\n  \"hashtags\": [\"GraphicDesign\", \"PortfolioBuilding\", \"StudentCareer\"],\n  \"image_prompt\": \"A professional graphic designer working on their portfolio with a laptop and various design files\"\n}",
+      "checks": {
+        "valid_json": true,
+        "schema_pass": true,
+        "caption_words": 25,
+        "length_pass": false,
+        "no_hashtags_pass": true,
+        "hashtag_count_pass": true,
+        "hashtag_prefix_pass": false
+      }
+    },
+    "expanded_adapter": {
+      "raw_output": "{\"headline\": \"How to Build a Graphic Design Portfolio for Your Career\", \"caption\": \"A graphic design portfolio is a collection of your best work that showcases your skills and experience. It’s a great way to stand out in a competitive job market. Here are some tips on how to build a professional graphic design portfolio.\", \"cta\": \"Learn more about building a graphic design portfolio\", \"hashtags\": [\"GraphicDesignPortfolio\", \"GraphicDesignCareer\", \"GraphicDesignSkills\"], \"image_prompt\": \"Graphic design portfolio, graphic design career, graphic design skills\"}",
+      "checks": {
+        "valid_json": true,
+        "schema_pass": true,
+        "caption_words": 42,
+        "length_pass": false,
+        "no_hashtags_pass": true,
+        "hashtag_count_pass": true,
+        "hashtag_prefix_pass": false
+      }
+    }
+  },
+  {
+    "id": "example_007",
+    "campaign_id": "campaign_004",
+    "brief": {
+      "topic": "Documenting a beginner coding project",
+      "platform": "Instagram",
+      "audience": "Beginner programmers",
+      "tone": "Friendly",
+      "objective": "Education",
+      "visual_style": "Minimal paper cut illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Create social-media content matching the user's requirements. Return only valid JSON containing headline, caption, cta, hashtags, and image_prompt. Keep hashtags outside the caption. Do not invent facts or offers. Caption: 60–100 words. Exactly five hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Documenting a beginner coding project\", \"platform\": \"Instagram\", \"audience\": \"Beginner programmers\", \"tone\": \"Friendly\", \"objective\": \"Education\", \"visual_style\": \"Minimal paper cut illustration\", \"required_facts\": []}"
+      }
+    ],
+    "generation_settings": {
+      "max_new_tokens": 900,
+      "do_sample": false,
+      "corrective_retries": 0
+    },
+    "pretrained": {
+      "raw_output": "{\n  \"headline\": \"Starting Your Coding Journey? Here’s How I Documented My First Project!\",\n  \"caption\": \"Learning to code can be challenging, but documenting your progress is key. Follow along as I share tips and tricks for beginners like you! 🚀 #coding #beginner #programming #tutorial #learn\",\n  \"cta\": \"Join the conversation! Share your coding journey with us!\",\n  \"hashtags\": [\"#coding\", \"#beginner\", \"#programming\", \"#tutorial\", \"#learn\"],\n  \"image_prompt\": \"minimal paper cut illustration of a coding project\"\n}",
+      "checks": {
+        "valid_json": true,
+        "schema_pass": true,
+        "caption_words": 29,
+        "length_pass": false,
+        "no_hashtags_pass": false,
+        "hashtag_count_pass": true,
+        "hashtag_prefix_pass": true
+      }
+    },
+    "expanded_adapter": {
+      "raw_output": "{\"headline\": \"A Beginner’s Guide to Coding: My First Project\", \"caption\": \"I'm excited to share my first coding project with you! It was a fun challenge to learn about Python and create a simple calculator.\", \"cta\": \"Check out the code!\", \"hashtags\": [\"#codingforbeginners\", \"#pythonprogramming\", \"#codingchallenge\", \"#learnbydoing\", \"#codingjourney\"], \"image_prompt\": \"minimal paper cut illustration of a simple calculator\"}",
+      "checks": {
+        "valid_json": true,
+        "schema_pass": true,
+        "caption_words": 24,
+        "length_pass": false,
+        "no_hashtags_pass": true,
+        "hashtag_count_pass": true,
+        "hashtag_prefix_pass": true
+      }
+    }
+  },
+  {
+    "id": "example_008",
+    "campaign_id": "campaign_004",
+    "brief": {
+      "topic": "Documenting a beginner coding project",
+      "platform": "LinkedIn",
+      "audience": "Beginner programmers",
+      "tone": "Professional",
+      "objective": "Education",
+      "visual_style": "Minimal paper cut illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Create social-media content matching the user's requirements. Return only valid JSON containing headline, caption, cta, hashtags, and image_prompt. Keep hashtags outside the caption. Do not invent facts or offers. Caption: 80–130 words. Exactly three hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Documenting a beginner coding project\", \"platform\": \"LinkedIn\", \"audience\": \"Beginner programmers\", \"tone\": \"Professional\", \"objective\": \"Education\", \"visual_style\": \"Minimal paper cut illustration\", \"required_facts\": []}"
+      }
+    ],
+    "generation_settings": {
+      "max_new_tokens": 900,
+      "do_sample": false,
+      "corrective_retries": 0
+    },
+    "pretrained": {
+      "raw_output": "{\n  \"headline\": \"Starting Your Coding Journey: A Beginner’s Guide to Project Documentation\",\n  \"caption\": \"Embarking on your coding journey? This guide will walk you through documenting your first project. Learn best practices and tips for effective project documentation.\",\n  \"cta\": \"Join the conversation! Share your project documentation tips in the comments below.\",\n  \"hashtags\": [\"#CodingJourney\", \"#BeginnerProgrammer\", \"#ProjectDocumentation\"],\n  \"image_prompt\": \"A minimal paper cut illustration of a coding project with a code snippet and a book\"\n}",
+      "checks": {
+        "valid_json": true,
+        "schema_pass": true,
+        "caption_words": 24,
+        "length_pass": false,
+        "no_hashtags_pass": true,
+        "hashtag_count_pass": true,
+        "hashtag_prefix_pass": true
+      }
+    },
+    "expanded_adapter": {
+      "raw_output": "{\"headline\": \"A Beginner’s Guide to Coding Projects\", \"caption\": \"Coding projects are an essential part of learning to code. In this post, I’ll share my experience with a beginner-level project that I completed recently. It was a great way to learn about the basics of programming and how to approach a project from scratch.\", \"cta\": \"Share your own beginner project in the comments below!\", \"hashtags\": [\"#codingproject\", \"#beginnersguide\", \"#programming\"], \"image_prompt\": \"Minimal paper cut illustration of a computer keyboard\"}",
+      "checks": {
+        "valid_json": true,
+        "schema_pass": true,
+        "caption_words": 46,
+        "length_pass": false,
+        "no_hashtags_pass": true,
+        "hashtag_count_pass": true,
+        "hashtag_prefix_pass": true
+      }
+    }
+  },
+  {
+    "id": "example_017",
+    "campaign_id": "campaign_009",
+    "brief": {
+      "topic": "Presenting results from a beginner data project",
+      "platform": "Instagram",
+      "audience": "Students learning data analysis",
+      "tone": "Friendly",
+      "objective": "Education",
+      "visual_style": "Minimal paper cut illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Create social-media content matching the user's requirements. Return only valid JSON containing headline, caption, cta, hashtags, and image_prompt. Keep hashtags outside the caption. Do not invent facts or offers. Caption: 60–100 words. Exactly five hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Presenting results from a beginner data project\", \"platform\": \"Instagram\", \"audience\": \"Students learning data analysis\", \"tone\": \"Friendly\", \"objective\": \"Education\", \"visual_style\": \"Minimal paper cut illustration\", \"required_facts\": []}"
+      }
+    ],
+    "generation_settings": {
+      "max_new_tokens": 900,
+      "do_sample": false,
+      "corrective_retries": 0
+    },
+    "pretrained": {
+      "raw_output": "{\n  \"headline\": \"🚀 Exciting! 🌟 Check Out My Beginner Data Project Results!\",\n  \"caption\": \"Just finished a fun data analysis project for all you budding analysts out there! Dive into the details and learn some cool tips along the way.\",\n  \"cta\": \"🔍 Explore the project →\",\n  \"hashtags\": [\"#DataAnalysis\", \"#BeginnerProjects\", \"#LearningJourney\", \"#DataScience\", \"#ProjectReview\"],\n  \"image_prompt\": \"A minimalistic paper cut illustration of a graduation cap with a data visualization chart in the background\"\n}",
+      "checks": {
+        "valid_json": true,
+        "schema_pass": true,
+        "caption_words": 26,
+        "length_pass": false,
+        "no_hashtags_pass": true,
+        "hashtag_count_pass": true,
+        "hashtag_prefix_pass": true
+      }
+    },
+    "expanded_adapter": {
+      "raw_output": "{\"headline\": \"Data Analysis Project Results!\", \"caption\": \"I'm excited to share the results of my first data analysis project with you all! 📊 Here are the findings I've discovered in my beginner data analysis journey.\", \"cta\": \"Check out the full report!\", \"hashtags\": [\"#DataAnalysis\", \"#BeginnerProject\", \"#LearningJourney\", \"#DataScience\", \"#StudentProjects\"], \"image_prompt\": \"A minimal paper cut illustration of a graduation cap and a graph\"}",
+      "checks": {
+        "valid_json": true,
+        "schema_pass": true,
+        "caption_words": 27,
+        "length_pass": false,
+        "no_hashtags_pass": true,
+        "hashtag_count_pass": true,
+        "hashtag_prefix_pass": true
+      }
+    }
+  },
+  {
+    "id": "example_018",
+    "campaign_id": "campaign_009",
+    "brief": {
+      "topic": "Presenting results from a beginner data project",
+      "platform": "LinkedIn",
+      "audience": "Students learning data analysis",
+      "tone": "Professional",
+      "objective": "Education",
+      "visual_style": "Minimal paper cut illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Create social-media content matching the user's requirements. Return only valid JSON containing headline, caption, cta, hashtags, and image_prompt. Keep hashtags outside the caption. Do not invent facts or offers. Caption: 80–130 words. Exactly three hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Presenting results from a beginner data project\", \"platform\": \"LinkedIn\", \"audience\": \"Students learning data analysis\", \"tone\": \"Professional\", \"objective\": \"Education\", \"visual_style\": \"Minimal paper cut illustration\", \"required_facts\": []}"
+      }
+    ],
+    "generation_settings": {
+      "max_new_tokens": 900,
+      "do_sample": false,
+      "corrective_retries": 0
+    },
+    "pretrained": {
+      "raw_output": "{\n  \"headline\": \"Unlocking Insights: A Beginner’s Data Analysis Project\",\n  \"caption\": \"Join me in exploring the journey of a novice data analyst as they present their findings. This project serves as a valuable resource for students embarking on their data analysis journey.\",\n  \"cta\": \"Learn More About Data Analysis\",\n  \"hashtags\": [\"#DataAnalysis\", \"#BeginnerProjects\", \"#DataJourney\"],\n  \"image_prompt\": \"A minimalistic paper cut illustration featuring a young student holding a presentation slide with graphs and charts.\"\n}",
+      "checks": {
+        "valid_json": true,
+        "schema_pass": true,
+        "caption_words": 31,
+        "length_pass": false,
+        "no_hashtags_pass": true,
+        "hashtag_count_pass": true,
+        "hashtag_prefix_pass": true
+      }
+    },
+    "expanded_adapter": {
+      "raw_output": "{\"headline\": \"Data Analysis Project Results\", \"caption\": \"I recently completed a beginner-level data analysis project for my class. I present the findings here.\", \"cta\": \"Read more about the project\", \"hashtags\": [\"#dataanalysis\", \"#beginnerproject\", \"#classwork\"], \"image_prompt\": \"Minimal paper cut illustration of a computer with a graph\"}",
+      "checks": {
+        "valid_json": true,
+        "schema_pass": true,
+        "caption_words": 17,
+        "length_pass": false,
+        "no_hashtags_pass": true,
+        "hashtag_count_pass": true,
+        "hashtag_prefix_pass": true
+      }
+    }
+  }
+]

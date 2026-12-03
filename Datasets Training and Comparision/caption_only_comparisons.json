@@ -1,0 +1,206 @@
+[
+  {
+    "example_index": 0,
+    "brief": {
+      "topic": "Planning a focused study session",
+      "platform": "Instagram",
+      "audience": "University students",
+      "tone": "Friendly",
+      "objective": "Engagement",
+      "visual_style": "Isometric illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Write only the social-media caption. Do not return JSON, a headline, a separate CTA, or hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Planning a focused study session\", \"platform\": \"Instagram\", \"audience\": \"University students\", \"tone\": \"Friendly\", \"objective\": \"Engagement\", \"visual_style\": \"Isometric illustration\", \"required_facts\": []}\nWrite 60–100 words.\nExplain three concrete actions relevant to the topic.\nDo not promise tips without providing them.\nDo not invent facts, offers, or guaranteed results."
+      }
+    ],
+    "pretrained": {
+      "raw_caption": "Hey fellow students! 📚📅 Planning a killer study session? Here’s how you can make it happen: First, pick a quiet spot with minimal distractions. Second, create a schedule that fits your energy levels. Lastly, mix up your study materials and methods for a brain-friendly break. #StudySmarterNotHarder",
+      "word_count": 46,
+      "length_pass": false,
+      "no_hashtags_pass": false
+    },
+    "fine_tuned": {
+      "raw_caption": "Hey fellow students! 📚 Studying can be tough but with the right plan, it gets way easier. Here’s how: First, pick a quiet spot and set a timer for 50 minutes. Then, take a 10-minute break. Lastly, review what you learned. Try it out and let me know how it goes! 🙌 #StudySmarterNotHarder",
+      "word_count": 52,
+      "length_pass": false,
+      "no_hashtags_pass": false
+    }
+  },
+  {
+    "example_index": 1,
+    "brief": {
+      "topic": "Planning a focused study session",
+      "platform": "LinkedIn",
+      "audience": "University students",
+      "tone": "Professional",
+      "objective": "Engagement",
+      "visual_style": "Isometric illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Write only the social-media caption. Do not return JSON, a headline, a separate CTA, or hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Planning a focused study session\", \"platform\": \"LinkedIn\", \"audience\": \"University students\", \"tone\": \"Professional\", \"objective\": \"Engagement\", \"visual_style\": \"Isometric illustration\", \"required_facts\": []}\nWrite 80–130 words.\nExplain three concrete actions relevant to the topic.\nDo not promise tips without providing them.\nDo not invent facts, offers, or guaranteed results."
+      }
+    ],
+    "pretrained": {
+      "raw_caption": "Planning your next study session? Here are 3 steps to make it super effective! First, set clear goals and prioritize tasks. Next, create a quiet space free from distractions. Lastly, take regular breaks to avoid burnout. #StudySmarterNotHarder",
+      "word_count": 37,
+      "length_pass": false,
+      "no_hashtags_pass": false
+    },
+    "fine_tuned": {
+      "raw_caption": "Planning your next study session? Here are 3 steps to make it more effective: 1/ Set clear goals and prioritize topics. 2/ Use tools like apps or digital planners to stay organized. 3/ Take regular breaks to avoid burnout. #StudySmarterNotHarder",
+      "word_count": 40,
+      "length_pass": false,
+      "no_hashtags_pass": false
+    }
+  },
+  {
+    "example_index": 2,
+    "brief": {
+      "topic": "Planning tasks for a student team project",
+      "platform": "Instagram",
+      "audience": "University project teams",
+      "tone": "Friendly",
+      "objective": "Education",
+      "visual_style": "Isometric illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Write only the social-media caption. Do not return JSON, a headline, a separate CTA, or hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Planning tasks for a student team project\", \"platform\": \"Instagram\", \"audience\": \"University project teams\", \"tone\": \"Friendly\", \"objective\": \"Education\", \"visual_style\": \"Isometric illustration\", \"required_facts\": []}\nWrite 60–100 words.\nExplain three concrete actions relevant to the topic.\nDo not promise tips without providing them.\nDo not invent facts, offers, or guaranteed results."
+      }
+    ],
+    "pretrained": {
+      "raw_caption": "Starting a new semester? Your student team project is just around the corner! 📅✨ Here’s how to make it shine: Break down your big project into smaller tasks (Action 1), create a shared digital calendar (Action 2), and assign roles based on strengths (Action 3). Stay organized, stay focused, and watch your project soar! 🚀 #StudentProjects #TeamWork #ProjectManagement",
+      "word_count": 56,
+      "length_pass": false,
+      "no_hashtags_pass": false
+    },
+    "fine_tuned": {
+      "raw_caption": "Starting a new semester? Your student team project is just around the corner! Here are 3 easy steps to get your project off to a great start:\n\n1. **Gather Team**: Make sure everyone knows the project goals and has a clear role. It’s all about teamwork!\n\n2. **Plan Tasks**: Break down the project into smaller, manageable tasks. Use an app like Trello or Asana to keep track of what needs to be done.\n\n3. **Set Deadlines**: Assign deadlines for each task. This helps manage time and keeps everyone on track. Remember, it's better to finish early than late!\n\nLet’s make this semester a success! 🚀✨",
+      "word_count": 104,
+      "length_pass": false,
+      "no_hashtags_pass": true
+    }
+  },
+  {
+    "example_index": 3,
+    "brief": {
+      "topic": "Planning tasks for a student team project",
+      "platform": "LinkedIn",
+      "audience": "University project teams",
+      "tone": "Professional",
+      "objective": "Education",
+      "visual_style": "Isometric illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Write only the social-media caption. Do not return JSON, a headline, a separate CTA, or hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Planning tasks for a student team project\", \"platform\": \"LinkedIn\", \"audience\": \"University project teams\", \"tone\": \"Professional\", \"objective\": \"Education\", \"visual_style\": \"Isometric illustration\", \"required_facts\": []}\nWrite 80–130 words.\nExplain three concrete actions relevant to the topic.\nDo not promise tips without providing them.\nDo not invent facts, offers, or guaranteed results."
+      }
+    ],
+    "pretrained": {
+      "raw_caption": "Starting a semester-long project can be overwhelming! Here are 3 key steps for your student team: 1) Break down tasks into manageable chunks; 2) Assign responsibilities clearly among team members; 3) Regularly update each other on progress with regular check-ins. Let’s make this project a success together! 🚀✨",
+      "word_count": 49,
+      "length_pass": false,
+      "no_hashtags_pass": true
+    },
+    "fine_tuned": {
+      "raw_caption": "Starting a new semester? Your student team project is just around the corner! Here are 3 key steps to ensure success: 1/ Break down your project into manageable tasks and set clear deadlines. 2/ Assign roles based on each member’s strengths to maximize efficiency. 3/ Regularly check progress with regular meetings to stay on track. Let's collaborate and make this semester a blast! 🚀✨",
+      "word_count": 63,
+      "length_pass": false,
+      "no_hashtags_pass": true
+    }
+  },
+  {
+    "example_index": 4,
+    "brief": {
+      "topic": "Designing a simple board game prototype",
+      "platform": "Instagram",
+      "audience": "Student game designers",
+      "tone": "Friendly",
+      "objective": "Engagement",
+      "visual_style": "Soft gouache illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Write only the social-media caption. Do not return JSON, a headline, a separate CTA, or hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Designing a simple board game prototype\", \"platform\": \"Instagram\", \"audience\": \"Student game designers\", \"tone\": \"Friendly\", \"objective\": \"Engagement\", \"visual_style\": \"Soft gouache illustration\", \"required_facts\": []}\nWrite 60–100 words.\nExplain three concrete actions relevant to the topic.\nDo not promise tips without providing them.\nDo not invent facts, offers, or guaranteed results."
+      }
+    ],
+    "pretrained": {
+      "raw_caption": "🎨 Crafting a Simple Board Game Prototype 🎲\n\nHey fellow student game designers! 🙋‍♀️\n\nGot an idea for your next board game? Let's make it a reality! Here are three steps to get you started:\n\n1. Sketch out your game’s concept and rules on paper. It’s like drawing a map of your adventure!\n2. Create a prototype using soft gouache paints. It’s fun, colorful, and helps you see how your game flows.\n3. Playtest with friends and gather feedback. Remember, every great game starts with a few tweaks!\n\nLet’s turn our ideas into prototypes together! 💪 #GameDesign #Prototype #BoardGames",
+      "word_count": 95,
+      "length_pass": true,
+      "no_hashtags_pass": false
+    },
+    "fine_tuned": {
+      "raw_caption": "🎨 Designing a simple board game? Let's chat! 🎲 As student game designers, we're all about creating fun and engaging prototypes. Here are three steps to get you started:\n\n1️⃣ Sketch out your game concept: What’s the theme? Who’s the target audience?\n\n2️⃣ Create a prototype: Start with a basic board and pieces. It doesn’t have to be perfect!\n\n3️⃣ Playtest and refine: Get feedback from friends or classmates. Make adjustments based on their suggestions.\n\nLet us know how it goes! #GameDesign #Prototype #StudentGamer",
+      "word_count": 82,
+      "length_pass": true,
+      "no_hashtags_pass": false
+    }
+  },
+  {
+    "example_index": 5,
+    "brief": {
+      "topic": "Designing a simple board game prototype",
+      "platform": "LinkedIn",
+      "audience": "Student game designers",
+      "tone": "Professional",
+      "objective": "Engagement",
+      "visual_style": "Soft gouache illustration",
+      "required_facts": []
+    },
+    "prompt": [
+      {
+        "role": "system",
+        "content": "Write only the social-media caption. Do not return JSON, a headline, a separate CTA, or hashtags."
+      },
+      {
+        "role": "user",
+        "content": "{\"topic\": \"Designing a simple board game prototype\", \"platform\": \"LinkedIn\", \"audience\": \"Student game designers\", \"tone\": \"Professional\", \"objective\": \"Engagement\", \"visual_style\": \"Soft gouache illustration\", \"required_facts\": []}\nWrite 80–130 words.\nExplain three concrete actions relevant to the topic.\nDo not promise tips without providing them.\nDo not invent facts, offers, or guaranteed results."
+      }
+    ],
+    "pretrained": {
+      "raw_caption": "Crafting a simple board game? Join us in designing a prototype! 🎲 Let's dive into the process of creating engaging gameplay mechanics, balancing rules, and visualizing our game world. Share your ideas, challenges, and successes with fellow student game designers. Let’s make learning fun together! 📝🎮 #GameDesign #Prototype #StudentCommunity",
+      "word_count": 47,
+      "length_pass": false,
+      "no_hashtags_pass": false
+    },
+    "fine_tuned": {
+      "raw_caption": "Creating engaging board games starts with a solid prototype. Here are three steps for student game designers: First, sketch out your game mechanics and rules on paper. Second, use soft gouache illustrations to visualize your game board and pieces. Lastly, playtest with friends to gather feedback and make adjustments. Let's collaborate and share our prototypes! 🎲🎨",
+      "word_count": 55,
+      "length_pass": false,
+      "no_hashtags_pass": true
+    }
+  }
+]
